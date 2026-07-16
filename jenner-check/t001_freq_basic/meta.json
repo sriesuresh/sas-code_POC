@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_freq_basic",
+  "source_file": "By Syntax/FREQ Procedure/1_Basic Frequency Reports.sas",
+  "source_blob_sha": "54f61bf0cd9abcb39c53aefb1fcdf99ab4e25cdc",
+  "source_commit": "332e26cea4eb47bd7b06e934ca18611b397074e0",
+  "notes": "Runs unmodified: default PROC FREQ against sashelp.cars, then TABLES for TYPE/ORIGIN individually and as a crosstab. No edits needed."
+}

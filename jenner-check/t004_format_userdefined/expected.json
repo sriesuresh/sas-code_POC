@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-07-16T09:11:00Z",
+  "_captured_run_id": "pinned-on-log-lines",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: FORMAT cyl defined (9 ranges).",
+    "NOTE: Wrote cars_formatted (12 rows, 6 columns).",
+    "NOTE: PROC CATALOG catalog=WORK.FORMATS"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

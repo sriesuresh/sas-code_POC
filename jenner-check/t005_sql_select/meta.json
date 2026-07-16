@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_sql_select",
+  "source_file": "By Syntax/SQL Procedure/1_Select columns to print.sas",
+  "source_blob_sha": "f1c86afd70398a4ac1e7263d7bcaa9b64579c007",
+  "source_commit": "332e26cea4eb47bd7b06e934ca18611b397074e0",
+  "notes": "Runs unmodified: PROC SQL selecting Name, Age, Height, Weight from sashelp.class. No edits needed."
+}
