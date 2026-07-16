@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_macro_series",
+  "source_file": "By Syntax/Macro Language/2_Creating_a_Series_of_Macro_Variables.sas",
+  "source_blob_sha": "9a58c609a4dfc8d96575023a8e71c391acef50ea",
+  "source_commit": "332e26cea4eb47bd7b06e934ca18611b397074e0",
+  "notes": "Adapted: the two sashelp.fish references were pointed at a small inline-datalines fish_mock table (Jenner's built-in sashelp library ships 12 reference tables and does not include sashelp.fish) covering the same 7 species. All three macro-variable-series techniques in the script (%LET/%SCAN, PROC SQL INTO with dash notation, DATA step + SYMPUTX) run unmodified against the mock table."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_data_step_compute",
+  "source_file": "By Syntax/DATA Step/Compute new columns with expressions and functions.sas",
+  "source_blob_sha": "919e464da797c91a50e3d3417d857b7a7b6d9fb5",
+  "source_commit": "332e26cea4eb47bd7b06e934ca18611b397074e0",
+  "notes": "Runs unmodified: filters sashelp.cars to Origin=Europe, computes KmH_Highway/City/Average, applies 4.1 format, prints first 10 rows. No edits needed."
+}

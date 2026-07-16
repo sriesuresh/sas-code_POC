@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_format_userdefined",
+  "source_file": "By Syntax/FORMAT Procedure/1_Create User-Defined Formats.sas",
+  "source_blob_sha": "c21654e70650843ada31c6c9f838ef0a66e62c26",
+  "source_commit": "332e26cea4eb47bd7b06e934ca18611b397074e0",
+  "notes": "Runs unmodified: defines 5 custom formats (cyl/esize/mpg/msrp/weight) with PROC FORMAT, applies them to sashelp.cars, lists the catalog with PROC CATALOG and PROC FORMAT FMTLIB. No edits needed."
+}

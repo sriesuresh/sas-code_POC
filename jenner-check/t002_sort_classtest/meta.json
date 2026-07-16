@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_sort_classtest",
+  "source_file": "By Syntax/SORT Procedure/1_Create a sorted copy of a table.sas",
+  "source_blob_sha": "c34878292c4827fcca52420ed20829abfca0e4d0",
+  "source_commit": "332e26cea4eb47bd7b06e934ca18611b397074e0",
+  "notes": "Runs unmodified: inline DATALINES build classtest, PROC PRINT before sort, PROC SORT by Name/Subject, PROC PRINT after. No edits needed."
+}

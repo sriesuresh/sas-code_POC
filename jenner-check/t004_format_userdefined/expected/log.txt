@@ -1,0 +1,22 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260715T062217Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT cyl defined (9 ranges).
+NOTE: FORMAT esize defined (4 ranges).
+NOTE: FORMAT mpg defined (4 ranges).
+NOTE: FORMAT msrp defined (4 ranges).
+NOTE: FORMAT weight defined (4 ranges).
+NOTE: DATA cars_formatted
+
+
+NOTE: Read 12 rows from sashelp.cars.
+NOTE: Wrote cars_formatted (12 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CATALOG catalog=WORK.FORMATS
+
+NOTE: PROC FORMAT library=WORK
+

@@ -1,0 +1,52 @@
+
+Contents of Catalog WORK.FORMATS
+Name                 Type       Description
+----                 ----       -----------
+CYL                  FORMAT     
+ESIZE                FORMAT     
+MPG                  FORMAT     
+MSRP                 FORMAT     
+WEIGHT               FORMAT     
+
+5 entries in catalog.
+
+The FORMAT Procedure
+Format Name: CYL
+    Start            End    Label
+        .              .    N/A
+        2              2    2 Cylinders - Motorcyles
+        3              3    3 Cylinders - Compact Cars
+        4              4    4 Cylinders - Compact Cars and Midsize Sedans
+        5              5    5 Cylinders - Midsize Cars and SUVs
+        6              6    6 Cylinders - Mid to Large Cars, SUVs and Trucks
+        8              8    8 Cylinders - Performance Cars, Large SUVs and Trucks
+       10             10    10 Cylinders - High-Performance Sports Cars and Trucks
+       12             12    12 Cylinders - Luxury and High-Performance Vehicles
+
+Format Name: ESIZE
+    Start            End    Label
+      LOW            1.5    Small Engines
+      1.6            2.5    Medium Engines
+      2.6              4    Large Engines
+      4.1           HIGH    Extra-Large Engines
+
+Format Name: MPG
+    Start            End    Label
+      LOW             19    Low Efficiency
+       20             29    Moderate Efficiency
+       30             39    High Efficiency
+       40           HIGH    Ultra Effciency
+
+Format Name: MSRP
+    Start            End    Label
+      LOW          30000    Budget-Friendly
+    30001          50000    Mid-Range
+    50001         100000    Premium
+   100001           HIGH    Luxury
+
+Format Name: WEIGHT
+    Start            End    Label
+      LOW           3000    Lightweight Vehicles
+     3001           5000    Midweight Vehicles
+     5001           7500    Heavyweight Vehicles
+     7501           HIGH    Super Heavy-Duty Vehicles

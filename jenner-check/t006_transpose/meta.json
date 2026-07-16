@@ -1,0 +1,7 @@
+{
+  "bundle": "t009_transpose",
+  "source_file": "By Syntax/TRANSPOSE Procedure/1_Transpose two columns into multiple rows per individual.sas",
+  "source_blob_sha": "fd6cb01a99fbffd5fd9f7f246db092f6be5604e0",
+  "source_commit": "332e26cea4eb47bd7b06e934ca18611b397074e0",
+  "notes": "Runs unmodified: PROC TRANSPOSE of sashelp.class by Name, transposing Height/Weight into rows. Produces 38 rows (19 students x 2 vars). No edits needed."
+}

@@ -1,0 +1,7 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260715T062217Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: PROC TRANSPOSE data=sashelp.class
+
+NOTE: Created 38 rows.
+NOTE: Output written to /tmp/work/r_4060d5f67cf54c29899a3b5d207baed9/work/226a456f-c38e-4e59-b793-a5250d92d048/data1.avro.
